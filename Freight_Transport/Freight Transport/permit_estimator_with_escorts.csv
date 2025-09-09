@@ -1,0 +1,4 @@
+state_input,state_matched,width_over_ft,height_over_ft,length_over_ft,weight_over_lbs,oversize_needed,overweight_needed,est_permit_cost_usd,night_travel_allowed,weekend_travel_policy,holiday_restrictions,curfew_notes,escort_rules,pilot_car_rules,pilot_cars_needed_guess,police_escort_needed_guess,bucket_truck_needed_guess,state_miles_est,days_est,pilot_car_cost_est,police_escort_cost_est,bucket_truck_cost_est,escort_total_est,total_permit_plus_escort_est
+VA,VA,,,,,False,,,,,As posted; see DMV109,Escort rules vary; see 24VAC20-82-130,,,0,0,0,200.0,0.5,0.0,0.0,0.0,0.0,0.0
+DC,DC,,,,,False,,,,,,,,,0,0,0,200.0,0.5,0.0,0.0,0.0,0.0,0.0
+MD,MD,,,,,False,,,,,"Overheight (≥14'6"") requires route survey certification",,,,0,0,0,200.0,0.5,0.0,0.0,0.0,0.0,0.0
