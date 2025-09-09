@@ -1,0 +1,4 @@
+state_input,state_matched,oversize_needed,overweight_needed,est_permit_cost_usd,width_over_ft,height_over_ft,length_over_ft,weight_over_lbs,night_travel_allowed,weekend_travel_policy,holiday_restrictions,curfew_notes,escort_rules,pilot_car_rules,notes
+VA,VA,False,False,,,,,,,,As posted; see DMV109,Escort rules vary; see 24VAC20-82-130,,,"Overload permits not valid on Interstates; max GVW 84,000 on state roads."
+DC,DC,False,False,,,,,,,,,,,,"DDOT lists single-axle legal limit 21,000 lbs."
+MD,MD,False,False,,,,,,,,"Overheight (≥14'6"") requires route survey certification",,,,"Special tunnel/bridge postings may reduce width to 96"" on some facilities (e.g., I‑895)."
